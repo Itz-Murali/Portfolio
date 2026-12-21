@@ -5,7 +5,7 @@
   import { EMAIL_URL, GITHUB_URL, TELEGRAM_URL } from '$lib/config/links.svelte';
   import type { PhosphorName } from '$lib/icons/index.svelte';
 
-  const AVATAR_URL = 'https://itz-murali-images.vercel.app/api';
+  const AVATAR_URL = 'https://itz-murali-images.vercel.app/murali';
   const AVATAR_FALLBACK = '/ch.jpg';
   const AVATAR_TIMEOUT = 2000;
   const fullText = 'Developer • Student • Tech Lover';
