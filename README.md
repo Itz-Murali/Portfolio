@@ -7,6 +7,8 @@
 **A fast, animated, 3D-flavoured developer portfolio built with SvelteKit, Tailwind CSS and Three.js.**
 
 [![Live Site](https://img.shields.io/badge/Live-itz--murali.com-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://www.itz-murali.com)
+
+
 [![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)](https://svelte.dev/docs/kit)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
