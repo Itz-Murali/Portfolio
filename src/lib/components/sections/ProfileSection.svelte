@@ -53,7 +53,7 @@
   });
 </script>
 
-<section class="relative isolate flex flex-col items-center px-4 pt-16 pb-16 min-h-[420px] md:min-h-[520px] md:justify-center lg:flex-row lg:justify-center lg:gap-16 xl:gap-24 lg:px-12 lg:min-h-[680px]">
+<section class="hero relative isolate flex flex-col items-center px-4 pt-16 pb-16 min-h-[420px] md:min-h-[520px] md:justify-center">
   <div aria-hidden="true" class="hero-bg absolute inset-0 -z-10 overflow-hidden">
     <picture class="contents"><source media="(max-width: 640px)" srcset="/hero-bg-mobile.webp" /><img src="/hero-bg.webp" alt="" class="hero-zoom w-full h-full object-cover object-center" fetchpriority="high" /></picture>
     <picture class="contents"><source media="(max-width: 640px)" srcset="/hero-night-mobile.webp" /><img src="/hero-night.webp" alt="" class="hero-zoom absolute inset-0 w-full h-full object-cover object-center opacity-0 dark:opacity-100 transition-opacity duration-1000" fetchpriority="low" /></picture>
@@ -71,13 +71,13 @@
     <path d="M0 40C80 18 150 58 240 46S350 24 400 38V60H0Z" opacity="0.55" />
   </svg>
 
-  <div class="coin-in mb-4 lg:mb-0 lg:shrink-0 [perspective:900px]">
+  <div class="coin-in hero-avatar-wrap mb-4 [perspective:900px]">
     <div class="[transform-style:preserve-3d]">
       <button
         type="button"
         onclick={() => spins++}
         aria-label="Spin profile picture"
-        class="coin relative block w-40 h-40 md:w-52 md:h-52 lg:w-80 lg:h-80 xl:w-[26rem] xl:h-[26rem] rounded-full"
+        class="coin relative block w-40 h-40 md:w-52 md:h-52 hero-avatar rounded-full"
         style="transform: rotateY({spins * 1080}deg)"
       >
         <span class="card-face absolute inset-0 rounded-full overflow-hidden">
@@ -102,16 +102,16 @@
     </div>
   </div>
 
-  <div class="flex flex-col items-center lg:items-start lg:text-left">
-  <h1 class="name-wipe text-5xl md:text-7xl lg:text-8xl font-name leading-normal px-3 text-gradient hero-name">Murali</h1>
+  <div class="hero-details flex flex-col items-center">
+  <h1 class="name-wipe text-5xl md:text-7xl font-name hero-title leading-normal px-3 text-gradient hero-name">Murali</h1>
 
-  <p style="animation-delay: 1.6s" class="rise min-h-7 whitespace-nowrap text-[13px] md:text-lg lg:text-2xl font-code font-medium text-foreground/80">
+  <p style="animation-delay: 1.6s" class="rise min-h-7 whitespace-nowrap text-[13px] md:text-lg hero-tagline font-code font-medium text-foreground/80">
     <span aria-hidden="true">{typedText}</span>
     <span class="sr-only">{fullText}</span>
     <span aria-hidden="true" class="inline-block align-middle w-0.5 h-4 bg-primary ml-1 animate-pulse"></span>
   </p>
 
-  <div class="flex gap-4 mt-4">
+  <div class="hero-links flex gap-4 mt-4">
     {#each heroLinks as link, i (link.name)}
       <a
         href={link.url}
