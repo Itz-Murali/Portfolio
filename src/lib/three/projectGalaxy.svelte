@@ -129,7 +129,7 @@ export const mountProjectGalaxy = async (el: HTMLElement, options: GalaxyOptions
 
   let velocity = 0;
   const WAVE_TIME = 2.2;
-  const messages = ['Gravity surge! 🌀', "Careful, don't fall in!", 'Spaghettification detected 🍝', 'The whole galaxy is spinning!', 'Stop poking the black hole 😅'];
+  const messages = ['Gravity surge!', "Careful, don't fall in!", 'Spaghettification detected', 'The whole galaxy is spinning!', 'Stop poking the black hole'];
   let surge = 0;
   let wave = 99;
   let clicks = 0;

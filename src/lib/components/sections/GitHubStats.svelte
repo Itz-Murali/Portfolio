@@ -40,7 +40,7 @@
   });
 </script>
 
-<section use:reveal={0.1} class="py-14 px-4 max-w-3xl mx-auto scroll-reveal">
+<section use:reveal class="py-14 px-4 max-w-3xl mx-auto scroll-reveal">
   <div class="relative isolate flex flex-col items-center gap-3 pt-2 mb-8">
     <CloudBg />
     <h2 class="text-3xl md:text-5xl font-elegant italic font-bold text-gradient">GitHub Stats</h2>

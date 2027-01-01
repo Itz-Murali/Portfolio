@@ -17,7 +17,6 @@
   let smileTimer: ReturnType<typeof setTimeout> | undefined;
   let mask: CanvasRenderingContext2D | null = null;
 
-  // Only the drawn character reacts, not the empty space around it.
   function onCharacter(e: PointerEvent) {
     if (!mask) return true;
     const x = (e.offsetX / canvas.clientWidth) * mask.canvas.width;
@@ -61,7 +60,6 @@
       .then(async ({ Player }) => {
         if (gone) return;
         player = new Player(canvas, { idle: !still, followPointer: still ? false : 'page', maxFrameRate: 30 });
-        // slight inset so hair never clips at the top; y keeps the body flush with the bottom
         Object.assign(player.view, { zoom: 0.97, y: -0.015 });
         await player.load(MODEL_URL);
         ready = true;

@@ -21,7 +21,7 @@
   };
 </script>
 
-<section use:reveal={0.1} class="scroll-reveal">
+<section use:reveal class="scroll-reveal">
   <div class="relative isolate pt-8 pb-14">
     <CloudBg />
     <div class="max-w-5xl mx-auto px-4 md:px-8">

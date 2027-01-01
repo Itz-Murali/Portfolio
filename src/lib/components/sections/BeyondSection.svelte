@@ -27,7 +27,7 @@
   ></button>
 {/snippet}
 
-<section use:reveal={0.1} class="py-14 px-4 md:px-8 max-w-5xl mx-auto scroll-reveal">
+<section use:reveal class="py-14 px-4 md:px-8 max-w-5xl mx-auto scroll-reveal">
   <div class="relative isolate text-center mb-8 pt-2">
     <CloudBg />
     <h2 class="text-3xl md:text-5xl font-elegant italic font-bold text-gradient">My Hobbies</h2>

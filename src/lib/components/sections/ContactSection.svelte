@@ -25,7 +25,7 @@
   });
 </script>
 
-<section use:reveal={0.15} class="py-16 px-4 max-w-5xl mx-auto scroll-reveal">
+<section use:reveal class="py-16 px-4 max-w-5xl mx-auto scroll-reveal">
   <div class="relative isolate text-center mb-8 pt-2">
     <CloudBg />
     <h2 class="text-3xl md:text-5xl font-elegant italic font-bold text-gradient">Contact Me</h2>

@@ -6,7 +6,7 @@
   import { featuredProjects } from '$lib/data/projects.svelte';
 </script>
 
-<section use:reveal={0.15} class="py-16 px-4 md:px-8 max-w-6xl mx-auto scroll-reveal">
+<section use:reveal class="py-16 px-4 md:px-8 max-w-6xl mx-auto scroll-reveal">
   <div class="relative isolate text-center mb-10 pt-2">
     <CloudBg />
     <h2 class="text-4xl md:text-5xl font-elegant italic font-bold text-gradient mb-4">My Projects</h2>

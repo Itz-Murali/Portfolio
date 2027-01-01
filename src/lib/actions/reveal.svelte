@@ -1,5 +1,4 @@
 <script module lang="ts">
-// Scroll speed (px/ms) above which sections skip their animation and appear at once.
 const FAST_SCROLL = 1.5;
 
 let lastY = 0;
@@ -17,7 +16,7 @@ const track = () => {
 
 const isScrollingFast = () => performance.now() - lastT < 200 && speed > FAST_SCROLL;
 
-export const reveal = (node: HTMLElement, threshold = 0.1) => {
+export const reveal = (node: HTMLElement) => {
   if (!tracking) {
     tracking = true;
     lastY = window.scrollY;
@@ -25,20 +24,23 @@ export const reveal = (node: HTMLElement, threshold = 0.1) => {
     window.addEventListener('scroll', track, { passive: true });
   }
 
+  if (node.getBoundingClientRect().top < window.innerHeight) return;
+
+  node.classList.add('reveal-pending');
+
   const show = (instant: boolean) => {
     if (instant) node.classList.add('reveal-instant');
+    node.classList.remove('reveal-pending');
     node.classList.add('visible');
     observer.disconnect();
   };
 
   const observer = new IntersectionObserver(
     ([entry]) => {
-      const passed = !entry.isIntersecting && entry.boundingClientRect.bottom < 0;
-      if (!entry.isIntersecting && !passed) return;
-      // Skipped past it, or flinging through the page: no animation, no waiting.
-      show(passed || isScrollingFast());
+      if (!entry.isIntersecting) return;
+      show(entry.boundingClientRect.bottom < 0 || isScrollingFast());
     },
-    { threshold }
+    { rootMargin: '100000px 0px 120px 0px' }
   );
   observer.observe(node);
   return { destroy: () => observer.disconnect() };

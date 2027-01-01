@@ -3,7 +3,7 @@
   import { aboutTags } from '$lib/data/hobbies.svelte';
 </script>
 
-<section use:reveal={0.1} class="py-14 md:py-20 px-4 md:px-8 max-w-4xl mx-auto scroll-reveal">
+<section use:reveal class="py-14 md:py-20 px-4 md:px-8 max-w-4xl mx-auto scroll-reveal">
   <div class="flex items-center justify-center gap-3 mb-6 md:mb-10">
     <span class="h-0.5 w-10 md:w-20 rounded-full bg-gradient-to-r from-transparent to-primary"></span>
     <h2 class="text-3xl md:text-5xl font-elegant italic font-bold text-gradient whitespace-nowrap">About Me</h2>
